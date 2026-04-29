@@ -1,0 +1,17 @@
+{
+  "traceId": "gos-thermal-0429",
+  "createdAt": "2026-04-29T01:47:34.493Z",
+  "scenario": "220kV 云湖变 / 2号主变油温异常与负荷高峰叠加",
+  "agents": [
+    "Intake Agent",
+    "Planner Agent",
+    "RAG Agent",
+    "Topology Agent",
+    "Risk Judge Agent",
+    "Dispatch Agent",
+    "Report Agent"
+  ],
+  "riskBefore": 89,
+  "riskAfter": 58,
+  "status": "completed"
+}
